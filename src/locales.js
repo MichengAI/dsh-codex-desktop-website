@@ -45,14 +45,14 @@ export const officialSupportBanner = {
 };
 
 export const viewVersionText = {
-  zh: "查看 v1.0.102",
-  en: "View v1.0.102",
-  ja: "v1.0.102 を見る",
-  es: "Ver v1.0.102",
-  fr: "Voir v1.0.102",
-  de: "v1.0.102 ansehen",
-  ru: "Посмотреть v1.0.102",
-  pt: "Ver v1.0.102",
+  zh: "查看 v1.0.105",
+  en: "View v1.0.105",
+  ja: "v1.0.105 を見る",
+  es: "Ver v1.0.105",
+  fr: "Voir v1.0.105",
+  de: "v1.0.105 ansehen",
+  ru: "Посмотреть v1.0.105",
+  pt: "Ver v1.0.105",
 };
 
 export const releaseBadge = {
