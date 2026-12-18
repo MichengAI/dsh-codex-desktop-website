@@ -1,5 +1,20 @@
 const desktopReleaseHistory = [
   {
+    version: "v1.0.106",
+    date: "2026-12-18",
+    url: "https://github.com/MichengAI/dsh-codex-desktop/releases/tag/v1.0.106",
+    zh: [
+      "内置 DSH 运行时升级到 0.3.0-rc.4，并同步升级 group（1.2.1）、scope（0.3.0-rc.4）与 timeout（0.3.0-rc.4）启动依赖。",
+      "全量内置插件升级到最新版本：Codex UI 2.4.24、IM Connect 1.0.66、Automation 1.2.1、Skills Manager 1.5.18、Archive Manager 1.10.1、Agency Agents 1.5.0、Codex Pet 1.1.9、BTW 1.4.10、Simplify 1.0.20、Code Review 1.0.23、PUA 1.0.22、Better Sidebar 0.35.1、dshmarket 1.88.4 与 Context 0.97.0。安装包按这些精确版本装配离线插件。",
+      "新安装继续随包 Context。从更早版本升级时，离线也能装上配套插件，并保留原有插件配置。",
+    ],
+    en: [
+      "The bundled DSH runtime moves to 0.3.0-rc.4, together with group (1.2.1), scope (0.3.0-rc.4), timeout (0.3.0-rc.4) and the required launch dependencies.",
+      "Bundled plugins are upgraded to their latest versions: Codex UI 2.4.24, IM Connect 1.0.66, Automation 1.2.1, Skills Manager 1.5.18, Archive Manager 1.10.1, Agency Agents 1.5.0, Codex Pet 1.1.9, BTW 1.4.10, Simplify 1.0.20, Code Review 1.0.23, PUA 1.0.22, Better Sidebar 0.35.1, dshmarket 1.88.4, and Context 0.97.0. The packaged build stages these exact versions.",
+      "New installs continue to bundle Context. Upgrades from older versions can install the bundled plugins offline and keep your existing plugin configuration.",
+    ],
+  },
+  {
     version: "v1.0.105",
     date: "2026-12-16",
     url: "https://github.com/MichengAI/dsh-codex-desktop/releases/tag/v1.0.105",

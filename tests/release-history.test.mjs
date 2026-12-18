@@ -7,7 +7,7 @@ test("publishes exactly the latest five desktop releases", () => {
   assert.equal(recentDesktopReleases.length, 5);
   assert.deepEqual(
     recentDesktopReleases.map((release) => release.version),
-    ["v1.0.105", "v1.0.104", "v1.0.103", "v1.0.102", "v1.0.101"],
+    ["v1.0.106", "v1.0.105", "v1.0.104", "v1.0.103", "v1.0.102"],
   );
 });
 

@@ -19,7 +19,7 @@ import {
 const desktopRepositoryUrl = "https://github.com/MichengAI/dsh-codex-desktop";
 const websiteRepositoryUrl = "https://github.com/MichengAI/dsh-codex-desktop-website";
 const releaseUrl = `${desktopRepositoryUrl}/releases/latest`;
-const currentReleaseUrl = `${desktopRepositoryUrl}/releases/tag/v1.0.105`;
+const currentReleaseUrl = `${desktopRepositoryUrl}/releases/tag/v1.0.106`;
 
 function getInitialTheme() {
   const savedTheme = window.localStorage.getItem("dsh-theme");
@@ -198,8 +198,8 @@ export function App() {
       <a className="official-support" href={currentReleaseUrl} target="_blank" rel="noreferrer" data-no-translate>
         <span className="page-width">
           <strong><i aria-hidden="true" />{locale === "zh" ? "已支持最新 DSH 官方版本" : (officialSupportBanner[locale] || "已支持最新 DSH 官方版本")}</strong>
-          <span>DeepSeek Harness 0.3.0-rc.3</span>
-          <b>{locale === "zh" ? "查看 v1.0.105" : (viewVersionText[locale] || "查看 v1.0.105")}<Arrow /></b>
+          <span>DeepSeek Harness 0.3.0-rc.4</span>
+          <b>{locale === "zh" ? "查看 v1.0.106" : (viewVersionText[locale] || "查看 v1.0.106")}<Arrow /></b>
         </span>
       </a>
       <section className="hero page-width" aria-labelledby="hero-title">
