@@ -8,7 +8,7 @@ Dieses Repository enthält den Quellcode der Vorstellungs- und Download-Website 
 
 Laden Sie die neueste Version über die [Releases-Seite der Desktop-App](https://github.com/MichengAI/dsh-codex-desktop/releases) herunter.
 
-Die aktuelle Desktop-Version ist **v1.0.106**, die **DSH 0.3.0-rc.4** und **14 Komponenten (einschließlich des Plugin-Marktes)** bündelt. Neuinstallationen enthalten Context. Das Abrechnungs-Plugin und der MCP-Connector sind nicht beigelegt; bereits installierte Exemplare bleiben erhalten. Sichern Sie wichtige Sitzungen vor dem Upgrade.
+Die aktuelle Desktop-Version ist **v1.0.107**, die **DSH 0.4.0-rc.2** und **14 Komponenten (einschließlich des Plugin-Marktes)** bündelt. Neuinstallationen enthalten Context. Das Abrechnungs-Plugin und der MCP-Connector sind nicht beigelegt; bereits installierte Exemplare bleiben erhalten. Sichern Sie wichtige Sitzungen vor dem Upgrade.
 
 ## Desktop-App herunterladen
 
